@@ -1,0 +1,63 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+h1 {
+
+    background-color: yellow;
+}
+body {
+    background-image: url("image.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+div {
+    width: 500px;
+    height: 200px;
+    background-color: White;
+
+}
+#div1 {
+    background: linear-gradient(black, red, green)
+}
+
+#div2 {
+    background: linear-gradient(to right, green, red)
+}
+#div3 {
+    background: linear-gradient(to bottom right, green, red)
+}
+
+#div4 {
+    background: radial-gradient(red, blue)
+}
+#div5 {
+    background: radial-gradient(circle, yellow, aqua)
+}
+@keyframes example {
+
+    0% {
+        background-color: blue;
+    }
+
+    25% {
+        background-color: green;
+    }
+
+    50% {
+        background-color: brown;
+    }
+
+    100% {
+        background-color: yellow;
+    }
+}
+        #div6 {
+            background-color: red;
+            animation-name: example;
+            animation-duration: 12s;
+    
+        }
